@@ -4,4 +4,4 @@
 [Google Sheets](https://docs.google.com/spreadsheets/d/1YctBd30HzfbJw3a0hbalkqFpAtMV1YHvd_cKH37Wqqg/edit?usp=sharing)
 
 ## インストール案内
-[インストール案内](Installation.md)
+[インストール案内](https://github.com/winup-zhou/MetroAts/wiki/Installation)
