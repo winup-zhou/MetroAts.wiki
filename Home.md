@@ -1,3 +1,5 @@
+現時点では、全ての内容は作成中です。
+
 # 保安装置端子台関連
 [Google Sheets](https://docs.google.com/spreadsheets/d/1YctBd30HzfbJw3a0hbalkqFpAtMV1YHvd_cKH37Wqqg/edit?usp=sharing)
 
