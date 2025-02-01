@@ -27,11 +27,11 @@ ATSプラグインの出力との連携。
 ATSプラグインの出力との連携。
 
 ## 保安装置関連
-Googleフォームをご参照ください。
+Googleシートをご参照ください。
 [Google Sheets](https://docs.google.com/spreadsheets/d/1YctBd30HzfbJw3a0hbalkqFpAtMV1YHvd_cKH37Wqqg/edit?usp=sharing)
 
 # サウンド出力
-Googleフォームをご参照ください。
+Googleシートをご参照ください。
 [Google Sheets](https://docs.google.com/spreadsheets/d/1YctBd30HzfbJw3a0hbalkqFpAtMV1YHvd_cKH37Wqqg/edit?usp=sharing)
 
 # 地上子関連
