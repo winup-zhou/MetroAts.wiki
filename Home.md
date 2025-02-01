@@ -4,4 +4,23 @@
 [Google Sheets](https://docs.google.com/spreadsheets/d/1YctBd30HzfbJw3a0hbalkqFpAtMV1YHvd_cKH37Wqqg/edit?usp=sharing)
 
 # インストール案内
-[インストール案内](https://github.com/winup-zhou/MetroAts/wiki/Installation)
+[インストール案内](https://github.com/winup-zhou/MetroAts/wiki/インストール案内)
+
+# 各プラグインの機能説明
+## コアプラグイン(MetroAts.dll)
+[コアプラグイン](https://github.com/winup-zhou/MetroAts/wiki/コアプラグイン)
+
+## メトロ·東葉保安装置プラグイン(MetroSignal.dll)
+[メトロ·東葉保安装置プラグイン](https://github.com/winup-zhou/MetroAts/wiki/メトロ·東葉保安装置プラグイン)
+
+## 東急保安装置プラグイン(TokyuSignal.dll)
+[東急保安装置プラグイン](https://github.com/winup-zhou/MetroAts/wiki/東急保安装置プラグイン)
+
+## 東武保安装置プラグイン(TobuSignal.dll)
+[東武保安装置プラグイン](https://github.com/winup-zhou/MetroAts/wiki/東武保安装置プラグイン)
+
+## 西武保安装置プラグイン(SeibuSignal.dll)
+[西武保安装置プラグイン](https://github.com/winup-zhou/MetroAts/wiki/西武保安装置プラグイン)
+
+## 相鉄·JR保安装置プラグイン(JR_SotetsuSignal.dll)
+[相鉄·JR保安装置プラグイン](https://github.com/winup-zhou/MetroAts/wiki/相鉄·JR保安装置プラグイン)
