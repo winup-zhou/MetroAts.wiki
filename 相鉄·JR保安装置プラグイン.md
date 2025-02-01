@@ -30,6 +30,10 @@ ATSプラグインの出力との連携。
 Googleフォームをご参照ください。
 [Google Sheets](https://docs.google.com/spreadsheets/d/1YctBd30HzfbJw3a0hbalkqFpAtMV1YHvd_cKH37Wqqg/edit?usp=sharing)
 
+# サウンド出力
+Googleフォームをご参照ください。
+[Google Sheets](https://docs.google.com/spreadsheets/d/1YctBd30HzfbJw3a0hbalkqFpAtMV1YHvd_cKH37Wqqg/edit?usp=sharing)
+
 # 地上子関連
 ## ATS-SN
 |種別|機能|対となるセクション|任意の値|
