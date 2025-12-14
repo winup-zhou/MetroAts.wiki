@@ -25,3 +25,6 @@
 
 ## メトロ総合プラグイン機能補足プラグイン(MetroPIAddon.dll)
 [メトロ総合プラグイン機能補足プラグイン](https://github.com/winup-zhou/MetroAts/wiki/メトロ総合プラグイン機能補足プラグイン)
+
+## bve-autopilotプラグイン機能連動プラグイン(MetroAtsBridge.dll)
+[bve-autopilotプラグイン機能連動プラグイン](https://github.com/winup-zhou/MetroAts/wiki/bve-autopilotプラグイン機能連動プラグイン)

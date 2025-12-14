@@ -1,0 +1,47 @@
+# インストール案内
+「MetroAtsBridge.dll」と「bve-autopilot-lib.dll」ファイルを同じフォルダに配置し、  
+同時にbve-autopilotプラグインの「autopilot.ini」設定ファイルとMetroAtsBridgeプラグインの「MetroAtsBridgeConfig.ini」設定ファイルを編集する。  
+最後に、VehiclePluginUsing.xmlファイルでは**MetroAtsBridge.dllのパスのみ**を指定してください。
+
+# 設定ファイルの説明
+bve-autopilotプラグインの設定ファイルについては以下を参照してください：
+[bve-autopilot Wiki](https://github.com/magicant/bve-autopilot/wiki)  
+
+MetroAtsBridgeプラグインの設定ファイル名は 「MetroAtsBridgeConfig.ini」です。 
+## `[standalonemode]`セクション 
+### 単体モードキーの位置
+ - **設定名:** `keyposition = Tokyu`
+ - **設定値:** キーの位置（単体モード）の名称（下表の通り）
+ - **単体モードは必ず書き込むこと**
+   - **東急:** `Tokyu`  
+   - **メトロ:** `Metro`   
+   - **東武:** `Tobu`   
+   - **西武:** `Seibu`    
+   - **相鉄:** `Sotetsu`   
+   - **JR:** `JR`  
+   - **東葉:** `ToyoKosoku` 
+### 運転切替スイッチ(単体モード)
+ - **設定名:** `tasckey = P`
+ - **設定値:** 指定したキーボードのキー名（bveのATSキー番号ではない、[詳細は](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms.keys?view=windowsdesktop-8.0)）
+  
+## `[Keys]`セクション 
+### TASC有効なキー位置
+ - **設定名:** `tascpositions = Tokyu,...`
+ - **設定値:** TASC有効なキー位置の名称（下表の通り）
+   - **東急:** `Tokyu`  
+   - **メトロ:** `Metro`   
+   - **東武:** `Tobu`   
+   - **西武:** `Seibu`    
+   - **相鉄:** `Sotetsu`   
+   - **JR:** `JR`  
+   - **東葉:** `ToyoKosoku`   
+### ATO有効なキー位置
+ - **設定名:** `atopositions = Metro,...`
+ - **設定値:** ATO有効なキー位置の名称（下表の通り）
+   - **東急:** `Tokyu`  
+   - **メトロ:** `Metro`   
+   - **東武:** `Tobu`   
+   - **西武:** `Seibu`    
+   - **相鉄:** `Sotetsu`   
+   - **JR:** `JR`  
+   - **東葉:** `ToyoKosoku`   
