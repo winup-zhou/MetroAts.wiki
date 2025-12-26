@@ -1,5 +1,5 @@
 # インストール案内
- - 「MetroAtsBridge.dll」と「bve-autopilot-lib.dll」ファイルを同じフォルダに入れてください
+ - 「MetroAtsBridge.dll」と「bve-autopilot-lib.dll」「bve-autopilot-lib64.dll」ファイルを同じフォルダに入れてください
  - bve-autopilotプラグインの「autopilot.ini」設定ファイルとMetroAtsBridgeプラグインの「MetroAtsBridgeConfig.ini」設定ファイルを共に配置ください
  - 最後に、VehiclePluginUsing.xmlファイルには**MetroAtsBridge.dllのパスのみ**を指定してください
 
