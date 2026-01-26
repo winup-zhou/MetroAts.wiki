@@ -1,6 +1,6 @@
 BveTs Map 2.02
 0;
-	Beacon.Put(44, 0, 100);
+	Beacon.Put(45, 0, 100);
 
 71000;
  	Beacon.Put(900, 0, 0);
@@ -31,7 +31,7 @@ BveTs Map 2.02
 72915;
  	Section.Begin(109, 110, 122, 126, 128);
 73000;
-	Beacon.Put(45, 0, 0);
+	Beacon.Put(45, 0, 100);
 73483-20;
  	Beacon.Put(31, 0, 0);
 73483;
@@ -102,7 +102,7 @@ BveTs Map 2.02
  	Section.Begin(109, 110, 119);
 
 77475;
- 	Beacon.Put(45, 0, 0);
+ 	Beacon.Put(45, 0, 100);
 
 77676-20;
  	Beacon.Put(31, 0, 0);
