@@ -23,6 +23,9 @@
 ## 相鉄·JR保安装置プラグイン(JR_SotetsuSignal.dll)
 [相鉄·JR保安装置プラグイン](https://github.com/winup-zhou/MetroAts/wiki/相鉄·JR保安装置プラグイン)
 
+## 小田急保安装置プラグイン(OdakyuSignal.dll)
+[小田急保安装置プラグイン](https://github.com/winup-zhou/MetroAts/wiki/小田急保安装置プラグイン)
+
 ## メトロ総合プラグイン機能補足プラグイン(MetroPIAddon.dll)
 [メトロ総合プラグイン機能補足プラグイン](https://github.com/winup-zhou/MetroAts/wiki/メトロ総合プラグイン機能補足プラグイン)
 
