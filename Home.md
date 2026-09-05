@@ -5,6 +5,8 @@
 [インストール案内](https://github.com/winup-zhou/MetroAts/wiki/インストール案内)
 
 # 各プラグインの機能説明
+ - Ver.2.x から、全プラグインで **出力端子のカスタマイズ**（各INIの `[output]` による論理キー→端子の変更）と **論理状態の公開**（`IPluginStateProvider`）に対応しています。詳細は各プラグインのページを参照してください。
+
 ## コアプラグイン(MetroAts.dll)
 [コアプラグイン](https://github.com/winup-zhou/MetroAts/wiki/コアプラグイン)
 
